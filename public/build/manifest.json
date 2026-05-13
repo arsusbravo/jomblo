@@ -1,0 +1,365 @@
+{
+  "_DialogTitle-zL_vnEd6.js": {
+    "file": "assets/DialogTitle-zL_vnEd6.js",
+    "name": "DialogTitle",
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts"
+    ]
+  },
+  "_InputError-DYMbunvS.js": {
+    "file": "assets/InputError-DYMbunvS.js",
+    "name": "InputError",
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts"
+    ]
+  },
+  "_Label-x7LXZTyJ.js": {
+    "file": "assets/Label-x7LXZTyJ.js",
+    "name": "Label",
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts"
+    ]
+  },
+  "_PasswordInput-CDc9cw3S.js": {
+    "file": "assets/PasswordInput-CDc9cw3S.js",
+    "name": "PasswordInput",
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts",
+      "_InputError-DYMbunvS.js"
+    ]
+  },
+  "_Spinner-G2wic1US.js": {
+    "file": "assets/Spinner-G2wic1US.js",
+    "name": "Spinner",
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts"
+    ]
+  },
+  "_TextLink-5WACCAOX.js": {
+    "file": "assets/TextLink-5WACCAOX.js",
+    "name": "TextLink",
+    "imports": [
+      "_dist-CzqWJxqC.js"
+    ]
+  },
+  "_check-CiRPV4ZZ.js": {
+    "file": "assets/check-CiRPV4ZZ.js",
+    "name": "check",
+    "imports": [
+      "resources/js/app.ts"
+    ]
+  },
+  "_confirm-Chsg919N.js": {
+    "file": "assets/confirm-Chsg919N.js",
+    "name": "confirm",
+    "imports": [
+      "_wayfinder-NEXo-IMj.js"
+    ]
+  },
+  "_dist-CzqWJxqC.js": {
+    "file": "assets/dist-CzqWJxqC.js",
+    "name": "dist"
+  },
+  "_login-C9hvbt58.js": {
+    "file": "assets/login-C9hvbt58.js",
+    "name": "login",
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts",
+      "_wayfinder-NEXo-IMj.js"
+    ]
+  },
+  "_password-D-Pq2bBB.js": {
+    "file": "assets/password-D-Pq2bBB.js",
+    "name": "password",
+    "imports": [
+      "_confirm-Chsg919N.js",
+      "_wayfinder-NEXo-IMj.js"
+    ]
+  },
+  "_verification-De442PMY.js": {
+    "file": "assets/verification-De442PMY.js",
+    "name": "verification",
+    "imports": [
+      "_wayfinder-NEXo-IMj.js"
+    ]
+  },
+  "_wayfinder-NEXo-IMj.js": {
+    "file": "assets/wayfinder-NEXo-IMj.js",
+    "name": "wayfinder"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-RddWytKQ.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/app.ts": {
+    "file": "assets/app-BEbE-cB5.js",
+    "name": "app",
+    "src": "resources/js/app.ts",
+    "isEntry": true,
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "_wayfinder-NEXo-IMj.js"
+    ],
+    "dynamicImports": [
+      "resources/js/pages/Dashboard.vue",
+      "resources/js/pages/Payment.vue",
+      "resources/js/pages/Welcome.vue",
+      "resources/js/pages/auth/ConfirmPassword.vue",
+      "resources/js/pages/auth/ForgotPassword.vue",
+      "resources/js/pages/auth/Login.vue",
+      "resources/js/pages/auth/Register.vue",
+      "resources/js/pages/auth/ResetPassword.vue",
+      "resources/js/pages/auth/TwoFactorChallenge.vue",
+      "resources/js/pages/auth/VerifyEmail.vue",
+      "resources/js/pages/bots/Create.vue",
+      "resources/js/pages/bots/Edit.vue",
+      "resources/js/pages/bots/Index.vue",
+      "resources/js/pages/settings/Appearance.vue",
+      "resources/js/pages/settings/Profile.vue",
+      "resources/js/pages/settings/Security.vue",
+      "resources/js/pages/telegram-users/Index.vue",
+      "resources/js/pages/telegram-users/Show.vue"
+    ],
+    "css": [
+      "assets/app-Ds1aFT64.css"
+    ]
+  },
+  "resources/js/pages/Dashboard.vue": {
+    "file": "assets/Dashboard-Ca3sWikl.js",
+    "name": "Dashboard",
+    "src": "resources/js/pages/Dashboard.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts"
+    ]
+  },
+  "resources/js/pages/Payment.vue": {
+    "file": "assets/Payment-CCAQEu23.js",
+    "name": "Payment",
+    "src": "resources/js/pages/Payment.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts"
+    ]
+  },
+  "resources/js/pages/Welcome.vue": {
+    "file": "assets/Welcome-BfFiks1M.js",
+    "name": "Welcome",
+    "src": "resources/js/pages/Welcome.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_dist-CzqWJxqC.js"
+    ]
+  },
+  "resources/js/pages/auth/ConfirmPassword.vue": {
+    "file": "assets/ConfirmPassword-CpST-zLN.js",
+    "name": "ConfirmPassword",
+    "src": "resources/js/pages/auth/ConfirmPassword.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts",
+      "_PasswordInput-CDc9cw3S.js",
+      "_Spinner-G2wic1US.js",
+      "_Label-x7LXZTyJ.js",
+      "_InputError-DYMbunvS.js",
+      "_confirm-Chsg919N.js"
+    ]
+  },
+  "resources/js/pages/auth/ForgotPassword.vue": {
+    "file": "assets/ForgotPassword-CV_0sNqq.js",
+    "name": "ForgotPassword",
+    "src": "resources/js/pages/auth/ForgotPassword.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts",
+      "_Spinner-G2wic1US.js",
+      "_Label-x7LXZTyJ.js",
+      "_InputError-DYMbunvS.js",
+      "_TextLink-5WACCAOX.js",
+      "_password-D-Pq2bBB.js"
+    ]
+  },
+  "resources/js/pages/auth/Login.vue": {
+    "file": "assets/Login-MGgA2cG7.js",
+    "name": "Login",
+    "src": "resources/js/pages/auth/Login.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts",
+      "_check-CiRPV4ZZ.js",
+      "_PasswordInput-CDc9cw3S.js",
+      "_Spinner-G2wic1US.js",
+      "_Label-x7LXZTyJ.js",
+      "_InputError-DYMbunvS.js",
+      "_TextLink-5WACCAOX.js",
+      "_password-D-Pq2bBB.js",
+      "_wayfinder-NEXo-IMj.js"
+    ]
+  },
+  "resources/js/pages/auth/Register.vue": {
+    "file": "assets/Register-8Q5-t-uz.js",
+    "name": "Register",
+    "src": "resources/js/pages/auth/Register.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts",
+      "_PasswordInput-CDc9cw3S.js",
+      "_Spinner-G2wic1US.js",
+      "_Label-x7LXZTyJ.js",
+      "_InputError-DYMbunvS.js",
+      "_TextLink-5WACCAOX.js",
+      "_wayfinder-NEXo-IMj.js"
+    ]
+  },
+  "resources/js/pages/auth/ResetPassword.vue": {
+    "file": "assets/ResetPassword-Co_yEVI-.js",
+    "name": "ResetPassword",
+    "src": "resources/js/pages/auth/ResetPassword.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts",
+      "_PasswordInput-CDc9cw3S.js",
+      "_Spinner-G2wic1US.js",
+      "_Label-x7LXZTyJ.js",
+      "_InputError-DYMbunvS.js",
+      "_password-D-Pq2bBB.js"
+    ]
+  },
+  "resources/js/pages/auth/TwoFactorChallenge.vue": {
+    "file": "assets/TwoFactorChallenge-CVB8QGnB.js",
+    "name": "TwoFactorChallenge",
+    "src": "resources/js/pages/auth/TwoFactorChallenge.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts",
+      "_login-C9hvbt58.js",
+      "_InputError-DYMbunvS.js"
+    ]
+  },
+  "resources/js/pages/auth/VerifyEmail.vue": {
+    "file": "assets/VerifyEmail-CQ7qPKkJ.js",
+    "name": "VerifyEmail",
+    "src": "resources/js/pages/auth/VerifyEmail.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts",
+      "_Spinner-G2wic1US.js",
+      "_TextLink-5WACCAOX.js",
+      "_verification-De442PMY.js"
+    ]
+  },
+  "resources/js/pages/bots/Create.vue": {
+    "file": "assets/Create-80zo10HV.js",
+    "name": "Create",
+    "src": "resources/js/pages/bots/Create.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts"
+    ]
+  },
+  "resources/js/pages/bots/Edit.vue": {
+    "file": "assets/Edit-U_3T9UC1.js",
+    "name": "Edit",
+    "src": "resources/js/pages/bots/Edit.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts"
+    ]
+  },
+  "resources/js/pages/bots/Index.vue": {
+    "file": "assets/Index-CXDgsjfz.js",
+    "name": "Index",
+    "src": "resources/js/pages/bots/Index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts"
+    ]
+  },
+  "resources/js/pages/settings/Appearance.vue": {
+    "file": "assets/Appearance-lttLeC9Z.js",
+    "name": "Appearance",
+    "src": "resources/js/pages/settings/Appearance.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts"
+    ]
+  },
+  "resources/js/pages/settings/Profile.vue": {
+    "file": "assets/Profile-DQe3mWIN.js",
+    "name": "Profile",
+    "src": "resources/js/pages/settings/Profile.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts",
+      "_PasswordInput-CDc9cw3S.js",
+      "_Label-x7LXZTyJ.js",
+      "_InputError-DYMbunvS.js",
+      "_DialogTitle-zL_vnEd6.js",
+      "_verification-De442PMY.js",
+      "_wayfinder-NEXo-IMj.js"
+    ]
+  },
+  "resources/js/pages/settings/Security.vue": {
+    "file": "assets/Security-BJA2Q-V-.js",
+    "name": "Security",
+    "src": "resources/js/pages/settings/Security.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts",
+      "_check-CiRPV4ZZ.js",
+      "_PasswordInput-CDc9cw3S.js",
+      "_Spinner-G2wic1US.js",
+      "_Label-x7LXZTyJ.js",
+      "_login-C9hvbt58.js",
+      "_InputError-DYMbunvS.js",
+      "_DialogTitle-zL_vnEd6.js",
+      "_wayfinder-NEXo-IMj.js"
+    ]
+  },
+  "resources/js/pages/telegram-users/Index.vue": {
+    "file": "assets/Index-BGfvD61t.js",
+    "name": "Index",
+    "src": "resources/js/pages/telegram-users/Index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts"
+    ]
+  },
+  "resources/js/pages/telegram-users/Show.vue": {
+    "file": "assets/Show-DheniPL_.js",
+    "name": "Show",
+    "src": "resources/js/pages/telegram-users/Show.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_dist-CzqWJxqC.js",
+      "resources/js/app.ts"
+    ]
+  }
+}
